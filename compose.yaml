@@ -54,7 +54,7 @@ services:
       - public
 
   ollama_demo_service:
-    image: ghcr.io/amperecomputingai/ollama-ampere:1.0.0-ol9
+    image: ghcr.io/amperecomputingai/ollama-ampere:v0.11.2
     container_name: ollama_demo_service
     volumes:
       - ollama:/root/.ollama
@@ -91,11 +91,11 @@ services:
     restart: unless-stopped
 
   ollama_for_agent_service:
-    image: ghcr.io/amperecomputingai/ollama-ampere:1.0.0-ol9
+    image: ghcr.io/amperecomputingai/ollama-ampere:v0.11.2
     container_name: ollama_for_agent_service
     restart: unless-stopped
     ports:
-      - "11434:11434"
+      - "11435:11434"
     networks:
       - public
     volumes:
